@@ -1,5 +1,131 @@
 [
   {
+    "id": "cc-si",
+    "domain": "cc.si",
+    "price": 24610,
+    "date": "2026-12-13",
+    "venue": "fruits.co",
+    "category": "Short Brandable",
+    "length": 2
+  },
+  {
+    "id": "xa-si",
+    "domain": "xa.si",
+    "price": 11400,
+    "date": "2026-12-13",
+    "venue": "Dynadot",
+    "category": "Short Brandable",
+    "length": 2
+  },
+  {
+    "id": "66-si",
+    "domain": "66.si",
+    "price": 8026,
+    "date": "2026-12-13",
+    "venue": "fruits.co",
+    "category": "Short Brandable",
+    "length": 2
+  },
+  {
+    "id": "employer-si",
+    "domain": "employer.si",
+    "price": 5666,
+    "date": "2026-12-13",
+    "venue": "Private",
+    "category": "Keyword",
+    "length": 8
+  },
+  {
+    "id": "criteria-si",
+    "domain": "criteria.si",
+    "price": 4500,
+    "date": "2026-12-13",
+    "venue": "Private",
+    "category": "Keyword",
+    "length": 8
+  },
+  {
+    "id": "come-si",
+    "domain": "come.si",
+    "price": 3306,
+    "date": "2026-12-13",
+    "venue": "Private",
+    "category": "Keyword",
+    "length": 4
+  },
+  {
+    "id": "raid-si",
+    "domain": "raid.si",
+    "price": 2274,
+    "date": "2026-12-13",
+    "venue": "Private",
+    "category": "AI Data",
+    "length": 4
+  },
+  {
+    "id": "secretary-si",
+    "domain": "secretary.si",
+    "price": 2030,
+    "date": "2026-12-13",
+    "venue": "Private",
+    "category": "Keyword",
+    "length": 9
+  },
+  {
+    "id": "which-si",
+    "domain": "which.si",
+    "price": 2024,
+    "date": "2026-12-13",
+    "venue": "Private",
+    "category": "Keyword",
+    "length": 5
+  },
+  {
+    "id": "gait-si",
+    "domain": "gait.si",
+    "price": 2000,
+    "date": "2026-12-13",
+    "venue": "Private",
+    "category": "AI Data",
+    "length": 4
+  },
+  {
+    "id": "because-si",
+    "domain": "because.si",
+    "price": 1975,
+    "date": "2026-12-13",
+    "venue": "Private",
+    "category": "Keyword",
+    "length": 7
+  },
+  {
+    "id": "leg-si",
+    "domain": "leg.si",
+    "price": 1975,
+    "date": "2026-12-13",
+    "venue": "Private",
+    "category": "Short Brandable",
+    "length": 3
+  },
+  {
+    "id": "maid-si",
+    "domain": "maid.si",
+    "price": 1925,
+    "date": "2026-12-13",
+    "venue": "Private",
+    "category": "AI Data",
+    "length": 4
+  },
+  {
+    "id": "zinc-si",
+    "domain": "zinc.si",
+    "price": 1827,
+    "date": "2026-12-13",
+    "venue": "Private",
+    "category": "Keyword",
+    "length": 4
+  },
+  {
     "id": "porno-si",
     "domain": "porno.si",
     "price": 21600,
